@@ -1,0 +1,6 @@
+{
+  "name": "Sonda",
+  "description": "Free, open-source minimalist digital Walkman MP3 player with spinning cassette animations, folder scanning, and 5-band equalizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
